@@ -1,5 +1,5 @@
 {
-  "aarch64-darwin": "sha256-Bm5zN4aVGWSJnrF4NU38Dm0k5FZkfpfNbsVuDP9fVdw=",
-  "aarch64-linux": "sha256-0oq7R91HpYvqEC2ilfZyEXFvek1hU2cuQ9IMEmT3Yis=",
-  "x86_64-linux": "sha256-Ot6qDaypy2v/ePTnVj7UqS1NyJEa0U6GQ9YP6YhtPXk="
+  "aarch64-darwin": "sha256-9F+bTjwGLrCBn/GjjiilPoEoUiGWRM9fqwW/iGUreE4=",
+  "aarch64-linux": "sha256-nTKkTaw1V9kdqWYMaxpD62y4KM1IigbF0kdFF74uzMg=",
+  "x86_64-linux": "sha256-GniebScIBZn/NEFwAH5n0j3m5+krypi9KQuGnTJTifs="
 }
